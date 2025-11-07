@@ -29,4 +29,4 @@ WorldBank.xlsx — Dataset obtained from Kaggle (Data is from World Bank)
 
 Project_1_Econometrics_Code.ipynb — Jupyter notebook of main script (mostly Python code, some R code chunks for specific uses)
 
-Econometrics Project 1.pdf — Final write up of the project 
+Econometrics_Project_1.pdf — Final write up of the project 
